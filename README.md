@@ -17,3 +17,5 @@ Then juste type on your shell :
 python main.py
 ```
 
+
+Files to provide at the root (not in this repository): `credentials.json` (Google OAuth client) and `recipient.csv` (same columns as `recipient.example.csv`); `token.json` is created at the first login.
